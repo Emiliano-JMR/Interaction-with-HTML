@@ -1,0 +1,82 @@
+body {
+  background-color: darkolivegreen;
+  color: whitesmoke;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.contenedorHamburguesa {
+  text-align: center;
+}
+
+.hoverText {
+  color: wheat;
+  font-size: 2.5rem;
+  display: inline-block;
+  cursor: pointer; 
+}
+
+.hoverText:hover {
+  color: red;
+  transform: scale(1.1); 
+}
+
+.botonActivo {
+  
+  color: black;
+  font-size: 1.5rem;
+  cursor: pointer; 
+  
+}
+
+.botonActivo:active {
+  color: grey; 
+  transform: scale(0.95); 
+}
+
+.contenedorContenido {
+  text-align: center;
+  max-width: 600px;
+  padding: 20px;
+}
+
+.hiddenCheckbox {
+  display: none;
+}
+
+.burgerHeading {
+  color:white;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  transition: color 0.3s ease;
+}
+
+.contenedorImagen {
+  text-align: center; 
+  margin-bottom: 20px;
+}
+
+.burgerImg {
+  max-width: 100%; 
+  border-radius: 20px; 
+}
+
+
+.textoInstruccion {
+  font-size: 1.2rem;
+}
+
+.triggerWord {
+  color:greenyellow;
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+.hiddenCheckbox:checked + .burgerHeading {
+  color: magenta; 
+}
